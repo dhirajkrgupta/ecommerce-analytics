@@ -17,9 +17,8 @@ Python, Pandas, Matplotlib, Excel
 - `cleaned_ecommerce_data.csv`  → Dataset used for analysis
 
 ## 💡 Key Insights
-- Identified top 20% customers contributing ~60% of total revenue.  
+- Identified top 20% customers contributing 73.5% of total revenue.  
 - Detected declining engagement in low-frequency segments.  
-- Highlighted actionable insights for targeted retention strategies.
 
 ---
 

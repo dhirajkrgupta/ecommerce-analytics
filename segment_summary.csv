@@ -1,0 +1,11 @@
+Customer_Segment,Count,Avg_Recency,Avg_Frequency,Avg_Monetary,Total_Revenue,Revenue_Pct
+About To Sleep,620,91.65,1.17,369.63,229172.18,2.6
+At Risk,509,138.14,4.17,1928.03,981368.24,11.2
+Champions,926,13.67,11.68,6168.93,5712430.7,64.9
+Hibernating,295,269.05,1.15,650.59,191923.35,2.2
+Lost,585,221.15,1.62,216.38,126584.69,1.4
+Loyal Customers,479,39.63,5.38,1766.04,845933.7,9.6
+Need Attention,202,53.83,2.32,1226.57,247767.97,2.8
+New Customers,137,19.48,1.0,370.31,50732.47,0.6
+Potential Loyalists,517,18.79,2.02,724.83,374734.85,4.3
+Promising,42,56.0,1.0,894.9,37585.59,0.4
